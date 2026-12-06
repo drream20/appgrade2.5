@@ -104,14 +104,50 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .bg-primary-navy { background-color: var(--primary-navy); }
 
         .input-style {
-            @apply w-full px-3 py-2 rounded-md border border-input-style bg-white transition duration-200 focus:outline-none focus:ring-2 focus:ring-brand-blue focus:ring-offset-2;
+            width: 100%;
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.375rem;
+            border: 1px solid var(--input-border);
+            background-color: var(--main-white);
+            transition: box-shadow 0.2s ease, border-color 0.2s ease;
+            outline: none;
+        }
+        .input-style:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px var(--brand-blue);
+            border-color: var(--brand-blue);
         }
 
         .btn-style {
-            @apply w-full bg-primary-navy text-white font-semibold py-3 rounded-md hover:bg-blue-900 transition duration-200 shadow-md focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+            width: 100%;
+            background-color: var(--primary-navy);
+            color: #fff;
+            font-weight: 600;
+            padding: 0.75rem 1rem;
+            border-radius: 0.375rem;
+            transition: background-color 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            outline: none;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-style:hover {
+            background-color: #1e3a8a;
+        }
+        .btn-style:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #fff;
+        }
+        .btn-style:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
         }
 
-        .helper-text { @apply text-gray-400 text-xs mt-2; }
+        .helper-text {
+            color: var(--secondary-text);
+            font-size: 0.75rem;
+            margin-top: 0.5rem;
+        }
     </style>
 </head>
 <body class="min-h-screen flex items-center justify-center p-4">
