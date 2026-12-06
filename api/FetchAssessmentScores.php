@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . "../instructor/config/database.php";
 // DEBUG: Remove next line in production!
 ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
