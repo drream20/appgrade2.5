@@ -2,7 +2,7 @@
 AddDefaultCharset UTF-8
 
 # If the app lives in a subfolder (e.g. https://yoursite.com/appgrade/), uncomment:
-# SetEnv APPGRADE_BASE_URL /appgrade
+# SetEnv APPGRADE_BASE_URL https://yoursite.com/appgrade
 
 # MySQL from hPanel → Websites → Manage → Databases (use database name, user, and password shown there)
 # Alternatively, use instructor/config/database.local.php (recommended).
@@ -12,6 +12,7 @@ AddDefaultCharset UTF-8
     # SetEnv APPGRADE_DB_NAME "u123456789_your_database"
     # SetEnv APPGRADE_DB_USER "u123456789_your_user"
     # SetEnv APPGRADE_DB_PASS "your_password"
+    #  SetEnv APPGRADE_BASE_URL https://yourdomain.com/gradingsheet
 </IfModule>
 
 # Hardening
